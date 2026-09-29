@@ -132,9 +132,9 @@
                     </div>
                     <ol>
                         <li><a href="https://console.cloud.google.com/">console.cloud.google.com</a> öffnen und anmelden.</li>
-                        <li>Oben ein Projekt auswählen oder <strong>Projekt erstellen</strong>.</li>
-                        <li>Links <strong>APIs &amp; Dienste › Bibliothek</strong> öffnen.</li>
-                        <li><strong>Google Analytics Data API</strong> suchen, anklicken und <strong>Aktivieren</strong>.</li>
+                        <li>Oben ein Projekt auswählen oder <strong>New Project</strong>.</li>
+                        <li>Links <strong>APIs &amp; Services › Library</strong> öffnen.</li>
+                        <li><strong>Google Analytics Data API</strong> suchen, anklicken und <strong>Enable</strong>.</li>
                     </ol>
                 </div>
             </section>
@@ -143,14 +143,14 @@
                 <div class="num">2</div>
                 <div>
                     <div class="step-title">
-                        <h2>Dienstkonto erstellen</h2>
+                        <h2>Service Account erstellen</h2>
                         <span class="tool">Google Cloud Console</span>
                     </div>
                     <ol>
-                        <li><strong>APIs &amp; Dienste › Anmeldedaten</strong> öffnen.</li>
-                        <li><strong>+ Anmeldedaten erstellen › Dienstkonto</strong> wählen.</li>
+                        <li><strong>APIs &amp; Services › Credentials</strong> öffnen.</li>
+                        <li><strong>+ Create credentials › Service account</strong> wählen.</li>
                         <li>Namen eingeben, z.&nbsp;B. <code>ga4-reporting-bot</code> (ID füllt sich automatisch).</li>
-                        <li><strong>Erstellen und fortfahren</strong>, danach <strong>Fortfahren</strong> und <strong>Fertig</strong>.</li>
+                        <li><strong>Create and continue</strong>, danach <strong>Continue</strong> und <strong>Done</strong>.</li>
                     </ol>
                 </div>
             </section>
@@ -163,10 +163,10 @@
                         <span class="tool">Google Cloud Console</span>
                     </div>
                     <ol>
-                        <li>Das neue Dienstkonto anklicken (endet auf <code>…iam.gserviceaccount.com</code>).</li>
-                        <li>Tab <strong>Schlüssel</strong> öffnen.</li>
-                        <li><strong>Schlüssel hinzufügen › Neuen Schlüssel erstellen</strong>.</li>
-                        <li><strong>JSON</strong> wählen und <strong>Erstellen</strong> – die Datei wird heruntergeladen.</li>
+                        <li>Den neuen Service Account anklicken (endet auf <code>…iam.gserviceaccount.com</code>).</li>
+                        <li>Tab <strong>Keys</strong> öffnen.</li>
+                        <li><strong>Add key › Create new key</strong>.</li>
+                        <li><strong>JSON</strong> wählen und <strong>Create</strong> – die Datei wird heruntergeladen.</li>
                     </ol>
                 </div>
             </section>
@@ -175,15 +175,15 @@
                 <div class="num">4</div>
                 <div>
                     <div class="step-title">
-                        <h2>Dienstkonto in GA4 freigeben</h2>
+                        <h2>Service Account in GA4 freigeben</h2>
                         <span class="tool">Google Analytics</span>
                     </div>
                     <ol>
-                        <li>E-Mail-Adresse des Dienstkontos kopieren (endet auf <code>…iam.gserviceaccount.com</code>).</li>
-                        <li><a href="https://analytics.google.com/">analytics.google.com</a> öffnen, unten links <strong>Verwaltung</strong> (Zahnrad).</li>
+                        <li>E-Mail-Adresse des Service Accounts kopieren (endet auf <code>…iam.gserviceaccount.com</code>).</li>
+                        <li><a href="https://analytics.google.com/">analytics.google.com</a> öffnen, unten links <strong>Admin</strong> (Zahnrad).</li>
                         <li>Prüfen, dass in der mittleren Spalte die richtige Property ausgewählt ist.</li>
-                        <li><strong>Kontozugriffsverwaltung › + › Nutzer hinzufügen</strong>.</li>
-                        <li>E-Mail einfügen, Rolle <strong>Betrachter</strong> wählen und <strong>Hinzufügen</strong>.</li>
+                        <li><strong>Account access management › + › Add users</strong>.</li>
+                        <li>E-Mail einfügen, Rolle <strong>Viewer</strong> wählen und <strong>Add</strong>.</li>
                     </ol>
                 </div>
             </section>
@@ -196,9 +196,9 @@
                         <span class="tool">Google Analytics</span>
                     </div>
                     <ol>
-                        <li>In GA4 unten links <strong>Verwaltung</strong> öffnen und die richtige Property prüfen.</li>
-                        <li><strong>Property-Einstellungen</strong> anklicken.</li>
-                        <li>Die <strong>Property-ID</strong> oben rechts kopieren – nur Ziffern, z.&nbsp;B. <code>123456789</code>.</li>
+                        <li>In GA4 unten links <strong>Admin</strong> öffnen und die richtige Property prüfen.</li>
+                        <li><strong>Property settings</strong> anklicken.</li>
+                        <li>Die <strong>Property ID</strong> oben rechts kopieren – nur Ziffern, z.&nbsp;B. <code>123456789</code>.</li>
                     </ol>
                 </div>
             </section>
@@ -211,7 +211,7 @@
 
         <footer class="page-footer">
             <span>GA4 API Setup-Merkblatt</span>
-            <span>Peter R. Stuhlmann, Stand: 23.09.2026</span>
+            <span>Peter R. Stuhlmann, Stand: 29.09.2026</span>
         </footer>
     </div>
 </body>

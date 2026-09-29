@@ -9,47 +9,47 @@ Create a standalone, beautifully styled HTML file (`ga4_setup_merkblatt.html`) o
 
 ## Content & Steps Specification
 
-Claude must include the following precise, step-by-step instructions in the final document:
+Claude must include the following precise, step-by-step instructions in the final document. The explanatory text is German, but all Google UI labels (menus, buttons, tabs, roles) are written in **English**, exactly as they appear in the English Google Cloud Console / GA4 interface:
 
 ### Part 1: Google Cloud Project & API Setup
 1. **Google Cloud Console öffnen:**
    - Go to [Google Cloud Console](https://console.cloud.google.com/) and log in.
-   - Select an existing project in the top header or click **Projekt erstellen**.
+   - Select an existing project in the top header or click **New Project**.
 2. **Google Analytics Data API aktivieren:**
-   - Navigate to **APIs & Dienste** > **Bibliothek** in the left menu.
+   - Navigate to **APIs & Services** > **Library** in the left menu.
    - Search for **Google Analytics Data API**.
-   - Click the result and click **Aktivieren** (Enable).
+   - Click the result and click **Enable**.
 
 ### Part 2: Service Account Creation
 1. **Zu den Anmeldedaten wechseln:**
-   - Go to **APIs & Dienste** > **Anmeldedaten** (Credentials).
-   - Click **+ Anmeldedaten erstellen** at the top and select **Dienstkonto** (Service account).
+   - Go to **APIs & Services** > **Credentials**.
+   - Click **+ Create credentials** at the top and select **Service account**.
 2. **Dienstkonto benennen:**
    - Enter a descriptive name (e.g., `ga4-reporting-bot`). The Service Account ID will auto-populate.
-   - Click **Erstellen und fortfahren** (Create and continue). Skip optional permission steps by clicking **Fortfahren** and **Fertig**.
+   - Click **Create and continue**. Skip optional permission steps by clicking **Continue** and **Done**.
 
 ### Part 3: JSON Key Generation
 1. **Schlüssel generieren:**
    - In the Service Accounts list, click the newly created account (ending in `...iam.gserviceaccount.com`).
-   - Switch to the **Schlüssel** (Keys) tab at the top.
-   - Click **Schlüssel hinzufügen** > **Neuen Schlüssel erstellen**.
-   - Select **JSON** as the key type and click **Erstellen** to download the file securely.
+   - Switch to the **Keys** tab at the top.
+   - Click **Add key** > **Create new key**.
+   - Select **JSON** as the key type and click **Create** to download the file securely.
 
 ### Part 4: GA4 Property Access Permission
 1. **E-Mail-Adresse kopieren:**
    - Copy the service account's email address (ending in `...@...iam.gserviceaccount.com`).
 2. **In GA4 freigeben:**
-   - Open [Google Analytics 4](https://analytics.google.com/) and click the **Verwaltung** (Gear icon) at the bottom left.
+   - Open [Google Analytics 4](https://analytics.google.com/) and click **Admin** (Gear icon) at the bottom left.
    - Ensure the correct property is selected in the middle column.
-   - Open **Kontozugriffsverwaltung** (Account Access Management).
-   - Click **+** > **Nutzer hinzufügen**, paste the service account email, check the **Betrachter** (Viewer) role, and click **Hinzufügen**.
+   - Open **Account access management**.
+   - Click **+** > **Add users**, paste the service account email, check the **Viewer** role, and click **Add**.
 
 ### Part 5: Locating the GA4 Property ID
 1. **Property-ID finden:**
-   - Open [Google Analytics 4](https://analytics.google.com/) and click **Verwaltung** at the bottom left.
+   - Open [Google Analytics 4](https://analytics.google.com/) and click **Admin** at the bottom left.
    - Ensure the correct property is active in the middle column.
-   - Click **Property-Einstellungen** (Property Settings).
-   - Copy the numeric **Property-ID** (e.g., `123456789`) from the top.
+   - Click **Property settings**.
+   - Copy the numeric **Property ID** (e.g., `123456789`) from the top.
 
 ---
 
