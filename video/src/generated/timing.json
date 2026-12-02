@@ -1,0 +1,2621 @@
+{
+ "intro": {
+  "duration": 12.542,
+  "segments": [
+   {
+    "file": "intro_0.mp3",
+    "start": 0.0,
+    "duration": 4.391,
+    "spoken": "Google Analytics 4 per API anbinden – Schritt für Schritt."
+   },
+   {
+    "file": "intro_1.mp3",
+    "start": 5.591,
+    "duration": 6.951,
+    "spoken": "Am Ende haben Sie zwei Dinge: eine Jason-Schlüsseldatei und die Property-ID Ihrer G A 4-Property."
+   }
+  ],
+  "cues": {
+   "two": 5.591,
+   "json": 7.671,
+   "pid": 9.431
+  },
+  "captions": [
+   {
+    "start": 0.0,
+    "end": 3.2,
+    "words": [
+     {
+      "text": "Google",
+      "t": 0.0
+     },
+     {
+      "text": "Analytics",
+      "t": 0.4
+     },
+     {
+      "text": "4",
+      "t": 0.96
+     },
+     {
+      "text": "per",
+      "t": 1.4
+     },
+     {
+      "text": "API",
+      "t": 1.6
+     },
+     {
+      "text": "anbinden",
+      "t": 2.24
+     },
+     {
+      "text": "–",
+      "t": 3.12
+     }
+    ]
+   },
+   {
+    "start": 3.2,
+    "end": 4.391,
+    "words": [
+     {
+      "text": "Schritt",
+      "t": 3.2
+     },
+     {
+      "text": "für",
+      "t": 3.6
+     },
+     {
+      "text": "Schritt.",
+      "t": 3.76
+     }
+    ]
+   },
+   {
+    "start": 5.591,
+    "end": 7.671,
+    "words": [
+     {
+      "text": "Am",
+      "t": 5.591
+     },
+     {
+      "text": "Ende",
+      "t": 5.831
+     },
+     {
+      "text": "haben",
+      "t": 6.151
+     },
+     {
+      "text": "Sie",
+      "t": 6.391
+     },
+     {
+      "text": "zwei",
+      "t": 6.591
+     },
+     {
+      "text": "Dinge:",
+      "t": 6.871
+     }
+    ]
+   },
+   {
+    "start": 7.671,
+    "end": 12.543,
+    "words": [
+     {
+      "text": "eine",
+      "t": 7.671
+     },
+     {
+      "text": "JSON-Schlüsseldatei",
+      "t": 7.991
+     },
+     {
+      "text": "und",
+      "t": 9.431
+     },
+     {
+      "text": "die",
+      "t": 9.751
+     },
+     {
+      "text": "Property-ID",
+      "t": 9.911
+     },
+     {
+      "text": "Ihrer",
+      "t": 10.951
+     },
+     {
+      "text": "GA4-Property.",
+      "t": 11.271
+     }
+    ]
+   }
+  ],
+  "hash": "79f2cdb36b88644fb0657955790bd8bbfb543b8c",
+  "lead": 1.0,
+  "tail": 1.0
+ },
+ "overview": {
+  "duration": 9.564,
+  "segments": [
+   {
+    "file": "overview_0.mp3",
+    "start": 0.0,
+    "duration": 2.223,
+    "spoken": "Das Ganze dauert nur wenige Minuten."
+   },
+   {
+    "file": "overview_1.mp3",
+    "start": 3.423,
+    "duration": 6.141,
+    "spoken": "Die ersten drei Schritte erledigen Sie in der Google Cloud Console, die letzten zwei in Google Analytics."
+   }
+  ],
+  "cues": {
+   "cloud": 3.423,
+   "ga": 7.103
+  },
+  "captions": [
+   {
+    "start": 0.0,
+    "end": 2.223,
+    "words": [
+     {
+      "text": "Das",
+      "t": 0.0
+     },
+     {
+      "text": "Ganze",
+      "t": 0.2
+     },
+     {
+      "text": "dauert",
+      "t": 0.56
+     },
+     {
+      "text": "nur",
+      "t": 0.933
+     },
+     {
+      "text": "wenige",
+      "t": 1.16
+     },
+     {
+      "text": "Minuten.",
+      "t": 1.56
+     }
+    ]
+   },
+   {
+    "start": 3.423,
+    "end": 5.303,
+    "words": [
+     {
+      "text": "Die",
+      "t": 3.423
+     },
+     {
+      "text": "ersten",
+      "t": 3.663
+     },
+     {
+      "text": "drei",
+      "t": 3.983
+     },
+     {
+      "text": "Schritte",
+      "t": 4.223
+     },
+     {
+      "text": "erledigen",
+      "t": 4.623
+     },
+     {
+      "text": "Sie",
+      "t": 5.103
+     }
+    ]
+   },
+   {
+    "start": 5.303,
+    "end": 7.103,
+    "words": [
+     {
+      "text": "in",
+      "t": 5.303
+     },
+     {
+      "text": "der",
+      "t": 5.423
+     },
+     {
+      "text": "Google",
+      "t": 5.583
+     },
+     {
+      "text": "Cloud",
+      "t": 5.903
+     },
+     {
+      "text": "Console,",
+      "t": 6.463
+     }
+    ]
+   },
+   {
+    "start": 7.103,
+    "end": 9.565,
+    "words": [
+     {
+      "text": "die",
+      "t": 7.103
+     },
+     {
+      "text": "letzten",
+      "t": 7.263
+     },
+     {
+      "text": "zwei",
+      "t": 7.583
+     },
+     {
+      "text": "in",
+      "t": 8.063
+     },
+     {
+      "text": "Google",
+      "t": 8.303
+     },
+     {
+      "text": "Analytics.",
+      "t": 8.623
+     }
+    ]
+   }
+  ],
+  "hash": "16ba2736141f616b60e2d7cb72e8e4862b50b212",
+  "lead": 0.5,
+  "tail": 1.0
+ },
+ "step1": {
+  "duration": 45.601,
+  "segments": [
+   {
+    "file": "step1_0.mp3",
+    "start": 0.0,
+    "duration": 4.391,
+    "spoken": "Schritt eins: die Google Analytics Data API aktivieren."
+   },
+   {
+    "file": "step1_1.mp3",
+    "start": 6.091,
+    "duration": 3.48,
+    "spoken": "Öffnen Sie die Google Cloud Console und melden Sie sich an."
+   },
+   {
+    "file": "step1_2.mp3",
+    "start": 10.771,
+    "duration": 2.301,
+    "spoken": "Wählen Sie oben ein Projekt aus –"
+   },
+   {
+    "file": "step1_3.mp3",
+    "start": 14.273,
+    "duration": 3.111,
+    "spoken": "oder legen Sie mit New Project ein neues an."
+   },
+   {
+    "file": "step1_4.mp3",
+    "start": 19.084,
+    "duration": 2.28,
+    "spoken": "Öffnen Sie dann links das Menü"
+   },
+   {
+    "file": "step1_5.mp3",
+    "start": 22.564,
+    "duration": 3.268,
+    "spoken": "und gehen Sie auf A-P-Is and Services,"
+   },
+   {
+    "file": "step1_6.mp3",
+    "start": 27.032,
+    "duration": 1.753,
+    "spoken": "dort auf Library."
+   },
+   {
+    "file": "step1_7.mp3",
+    "start": 30.485,
+    "duration": 3.56,
+    "spoken": "Suchen Sie nach Google Analytics Data API"
+   },
+   {
+    "file": "step1_8.mp3",
+    "start": 35.245,
+    "duration": 2.2,
+    "spoken": "und klicken Sie auf das Ergebnis."
+   },
+   {
+    "file": "step1_9.mp3",
+    "start": 39.145,
+    "duration": 2.38,
+    "spoken": "Jetzt nur noch auf Enable klicken."
+   },
+   {
+    "file": "step1_10.mp3",
+    "start": 42.725,
+    "duration": 2.876,
+    "spoken": "Fertig – die API ist aktiv."
+   }
+  ],
+  "cues": {
+   "url": 6.091,
+   "picker": 11.891,
+   "newproj": 15.393,
+   "menu": 20.604,
+   "apis": 23.764,
+   "library": 27.912,
+   "search": 30.485,
+   "result": 36.445,
+   "enable": 40.345,
+   "done": 42.725
+  },
+  "captions": [
+   {
+    "start": 0.0,
+    "end": 4.391,
+    "words": [
+     {
+      "text": "Schritt",
+      "t": 0.0
+     },
+     {
+      "text": "eins:",
+      "t": 0.4
+     },
+     {
+      "text": "die",
+      "t": 1.36
+     },
+     {
+      "text": "Google",
+      "t": 1.52
+     },
+     {
+      "text": "Analytics",
+      "t": 1.84
+     },
+     {
+      "text": "Data",
+      "t": 2.48
+     },
+     {
+      "text": "API",
+      "t": 2.88
+     },
+     {
+      "text": "aktivieren.",
+      "t": 3.44
+     }
+    ]
+   },
+   {
+    "start": 6.091,
+    "end": 8.011,
+    "words": [
+     {
+      "text": "Öffnen",
+      "t": 6.091
+     },
+     {
+      "text": "Sie",
+      "t": 6.491
+     },
+     {
+      "text": "die",
+      "t": 6.611
+     },
+     {
+      "text": "Google",
+      "t": 6.731
+     },
+     {
+      "text": "Cloud",
+      "t": 7.051
+     },
+     {
+      "text": "Console",
+      "t": 7.451
+     }
+    ]
+   },
+   {
+    "start": 8.011,
+    "end": 9.571,
+    "words": [
+     {
+      "text": "und",
+      "t": 8.011
+     },
+     {
+      "text": "melden",
+      "t": 8.331
+     },
+     {
+      "text": "Sie",
+      "t": 8.651
+     },
+     {
+      "text": "sich",
+      "t": 8.784
+     },
+     {
+      "text": "an.",
+      "t": 8.971
+     }
+    ]
+   },
+   {
+    "start": 10.771,
+    "end": 13.073,
+    "words": [
+     {
+      "text": "Wählen",
+      "t": 10.771
+     },
+     {
+      "text": "Sie",
+      "t": 11.171
+     },
+     {
+      "text": "oben",
+      "t": 11.411
+     },
+     {
+      "text": "ein",
+      "t": 11.731
+     },
+     {
+      "text": "Projekt",
+      "t": 11.891
+     },
+     {
+      "text": "aus",
+      "t": 12.371
+     },
+     {
+      "text": "–",
+      "t": 12.731
+     }
+    ]
+   },
+   {
+    "start": 14.273,
+    "end": 17.384,
+    "words": [
+     {
+      "text": "oder",
+      "t": 14.273
+     },
+     {
+      "text": "legen",
+      "t": 14.673
+     },
+     {
+      "text": "Sie",
+      "t": 14.993
+     },
+     {
+      "text": "mit",
+      "t": 15.193
+     },
+     {
+      "text": "New",
+      "t": 15.393
+     },
+     {
+      "text": "Project",
+      "t": 15.633
+     },
+     {
+      "text": "ein",
+      "t": 16.273
+     },
+     {
+      "text": "neues",
+      "t": 16.473
+     },
+     {
+      "text": "an.",
+      "t": 16.833
+     }
+    ]
+   },
+   {
+    "start": 19.084,
+    "end": 21.364,
+    "words": [
+     {
+      "text": "Öffnen",
+      "t": 19.084
+     },
+     {
+      "text": "Sie",
+      "t": 19.484
+     },
+     {
+      "text": "dann",
+      "t": 19.604
+     },
+     {
+      "text": "links",
+      "t": 19.964
+     },
+     {
+      "text": "das",
+      "t": 20.364
+     },
+     {
+      "text": "Menü",
+      "t": 20.604
+     }
+    ]
+   },
+   {
+    "start": 22.564,
+    "end": 25.832,
+    "words": [
+     {
+      "text": "und",
+      "t": 22.564
+     },
+     {
+      "text": "gehen",
+      "t": 22.844
+     },
+     {
+      "text": "Sie",
+      "t": 23.044
+     },
+     {
+      "text": "auf",
+      "t": 23.364
+     },
+     {
+      "text": "APIs",
+      "t": 23.764
+     },
+     {
+      "text": "and",
+      "t": 24.644
+     },
+     {
+      "text": "Services,",
+      "t": 24.884
+     }
+    ]
+   },
+   {
+    "start": 27.032,
+    "end": 28.785,
+    "words": [
+     {
+      "text": "dort",
+      "t": 27.032
+     },
+     {
+      "text": "auf",
+      "t": 27.432
+     },
+     {
+      "text": "Library.",
+      "t": 27.912
+     }
+    ]
+   },
+   {
+    "start": 30.485,
+    "end": 34.045,
+    "words": [
+     {
+      "text": "Suchen",
+      "t": 30.485
+     },
+     {
+      "text": "Sie",
+      "t": 30.885
+     },
+     {
+      "text": "nach",
+      "t": 31.005
+     },
+     {
+      "text": "Google",
+      "t": 31.365
+     },
+     {
+      "text": "Analytics",
+      "t": 31.685
+     },
+     {
+      "text": "Data",
+      "t": 32.405
+     },
+     {
+      "text": "API",
+      "t": 32.965
+     }
+    ]
+   },
+   {
+    "start": 35.245,
+    "end": 37.445,
+    "words": [
+     {
+      "text": "und",
+      "t": 35.245
+     },
+     {
+      "text": "klicken",
+      "t": 35.565
+     },
+     {
+      "text": "Sie",
+      "t": 35.885
+     },
+     {
+      "text": "auf",
+      "t": 36.125
+     },
+     {
+      "text": "das",
+      "t": 36.285
+     },
+     {
+      "text": "Ergebnis.",
+      "t": 36.445
+     }
+    ]
+   },
+   {
+    "start": 39.145,
+    "end": 41.525,
+    "words": [
+     {
+      "text": "Jetzt",
+      "t": 39.145
+     },
+     {
+      "text": "nur",
+      "t": 39.585
+     },
+     {
+      "text": "noch",
+      "t": 39.785
+     },
+     {
+      "text": "auf",
+      "t": 40.025
+     },
+     {
+      "text": "Enable",
+      "t": 40.345
+     },
+     {
+      "text": "klicken.",
+      "t": 40.905
+     }
+    ]
+   },
+   {
+    "start": 42.725,
+    "end": 45.601,
+    "words": [
+     {
+      "text": "Fertig",
+      "t": 42.725
+     },
+     {
+      "text": "–",
+      "t": 43.605
+     },
+     {
+      "text": "die",
+      "t": 43.712
+     },
+     {
+      "text": "API",
+      "t": 43.845
+     },
+     {
+      "text": "ist",
+      "t": 44.405
+     },
+     {
+      "text": "aktiv.",
+      "t": 44.645
+     }
+    ]
+   }
+  ],
+  "hash": "42b1d8890aac0386c1b16c5e90c25ef70bca3ebc",
+  "lead": 0.5,
+  "tail": 1.8
+ },
+ "step2": {
+  "duration": 41.81,
+  "segments": [
+   {
+    "file": "step2_0.mp3",
+    "start": 0.0,
+    "duration": 3.19,
+    "spoken": "Schritt zwei: einen Service Account erstellen."
+   },
+   {
+    "file": "step2_1.mp3",
+    "start": 4.89,
+    "duration": 4.47,
+    "spoken": "Öffnen Sie unter A-P-Is and Services den Bereich Credentials."
+   },
+   {
+    "file": "step2_2.mp3",
+    "start": 11.059,
+    "duration": 2.954,
+    "spoken": "Klicken Sie oben auf Create credentials"
+   },
+   {
+    "file": "step2_3.mp3",
+    "start": 15.214,
+    "duration": 2.38,
+    "spoken": "und wählen Sie Service account."
+   },
+   {
+    "file": "step2_4.mp3",
+    "start": 19.294,
+    "duration": 5.671,
+    "spoken": "Geben Sie einen aussagekräftigen Namen ein, zum Beispiel G A 4 Reporting Bot."
+   },
+   {
+    "file": "step2_5.mp3",
+    "start": 26.165,
+    "duration": 3.19,
+    "spoken": "Die Service-Account-ID füllt sich automatisch."
+   },
+   {
+    "file": "step2_6.mp3",
+    "start": 31.054,
+    "duration": 2.719,
+    "spoken": "Klicken Sie auf Create and continue."
+   },
+   {
+    "file": "step2_7.mp3",
+    "start": 35.474,
+    "duration": 3.817,
+    "spoken": "Die optionalen Berechtigungen überspringen Sie mit Continue"
+   },
+   {
+    "file": "step2_8.mp3",
+    "start": 40.49,
+    "duration": 1.32,
+    "spoken": "und Done."
+   }
+  ],
+  "cues": {
+   "creds": 8.33,
+   "create": 12.419,
+   "sa": 16.174,
+   "name": 19.294,
+   "id": 26.165,
+   "cac": 32.094,
+   "skip": 38.274,
+   "done": 40.97
+  },
+  "captions": [
+   {
+    "start": 0.0,
+    "end": 3.19,
+    "words": [
+     {
+      "text": "Schritt",
+      "t": 0.0
+     },
+     {
+      "text": "zwei:",
+      "t": 0.4
+     },
+     {
+      "text": "einen",
+      "t": 1.28
+     },
+     {
+      "text": "Service",
+      "t": 1.6
+     },
+     {
+      "text": "Account",
+      "t": 2.0
+     },
+     {
+      "text": "erstellen.",
+      "t": 2.4
+     }
+    ]
+   },
+   {
+    "start": 4.89,
+    "end": 9.359,
+    "words": [
+     {
+      "text": "Öffnen",
+      "t": 4.89
+     },
+     {
+      "text": "Sie",
+      "t": 5.29
+     },
+     {
+      "text": "unter",
+      "t": 5.61
+     },
+     {
+      "text": "APIs",
+      "t": 5.93
+     },
+     {
+      "text": "and",
+      "t": 6.73
+     },
+     {
+      "text": "Services",
+      "t": 6.89
+     },
+     {
+      "text": "den",
+      "t": 7.69
+     },
+     {
+      "text": "Bereich",
+      "t": 7.89
+     },
+     {
+      "text": "Credentials.",
+      "t": 8.33
+     }
+    ]
+   },
+   {
+    "start": 11.059,
+    "end": 14.014,
+    "words": [
+     {
+      "text": "Klicken",
+      "t": 11.059
+     },
+     {
+      "text": "Sie",
+      "t": 11.379
+     },
+     {
+      "text": "oben",
+      "t": 11.619
+     },
+     {
+      "text": "auf",
+      "t": 11.939
+     },
+     {
+      "text": "Create",
+      "t": 12.419
+     },
+     {
+      "text": "credentials",
+      "t": 12.899
+     }
+    ]
+   },
+   {
+    "start": 15.214,
+    "end": 17.594,
+    "words": [
+     {
+      "text": "und",
+      "t": 15.214
+     },
+     {
+      "text": "wählen",
+      "t": 15.454
+     },
+     {
+      "text": "Sie",
+      "t": 15.774
+     },
+     {
+      "text": "Service",
+      "t": 16.174
+     },
+     {
+      "text": "account.",
+      "t": 16.654
+     }
+    ]
+   },
+   {
+    "start": 19.294,
+    "end": 21.894,
+    "words": [
+     {
+      "text": "Geben",
+      "t": 19.294
+     },
+     {
+      "text": "Sie",
+      "t": 19.614
+     },
+     {
+      "text": "einen",
+      "t": 19.774
+     },
+     {
+      "text": "aussagekräftigen",
+      "t": 20.134
+     },
+     {
+      "text": "Namen",
+      "t": 21.014
+     },
+     {
+      "text": "ein,",
+      "t": 21.374
+     }
+    ]
+   },
+   {
+    "start": 21.894,
+    "end": 24.965,
+    "words": [
+     {
+      "text": "zum",
+      "t": 21.894
+     },
+     {
+      "text": "Beispiel",
+      "t": 22.014
+     },
+     {
+      "text": "ga4-reporting-bot.",
+      "t": 22.894
+     }
+    ]
+   },
+   {
+    "start": 26.165,
+    "end": 29.354,
+    "words": [
+     {
+      "text": "Die",
+      "t": 26.165
+     },
+     {
+      "text": "Service-Account-ID",
+      "t": 26.405
+     },
+     {
+      "text": "füllt",
+      "t": 27.845
+     },
+     {
+      "text": "sich",
+      "t": 28.085
+     },
+     {
+      "text": "automatisch.",
+      "t": 28.405
+     }
+    ]
+   },
+   {
+    "start": 31.054,
+    "end": 33.774,
+    "words": [
+     {
+      "text": "Klicken",
+      "t": 31.054
+     },
+     {
+      "text": "Sie",
+      "t": 31.454
+     },
+     {
+      "text": "auf",
+      "t": 31.614
+     },
+     {
+      "text": "Create",
+      "t": 32.094
+     },
+     {
+      "text": "and",
+      "t": 32.654
+     },
+     {
+      "text": "continue.",
+      "t": 32.894
+     }
+    ]
+   },
+   {
+    "start": 35.474,
+    "end": 39.29,
+    "words": [
+     {
+      "text": "Die",
+      "t": 35.474
+     },
+     {
+      "text": "optionalen",
+      "t": 35.914
+     },
+     {
+      "text": "Berechtigungen",
+      "t": 36.274
+     },
+     {
+      "text": "überspringen",
+      "t": 37.074
+     },
+     {
+      "text": "Sie",
+      "t": 37.714
+     },
+     {
+      "text": "mit",
+      "t": 37.994
+     },
+     {
+      "text": "Continue",
+      "t": 38.274
+     }
+    ]
+   },
+   {
+    "start": 40.49,
+    "end": 41.81,
+    "words": [
+     {
+      "text": "und",
+      "t": 40.49
+     },
+     {
+      "text": "Done.",
+      "t": 40.97
+     }
+    ]
+   }
+  ],
+  "hash": "678ae3837fbc804e837a9115b1d39a4c79912c46",
+  "lead": 0.5,
+  "tail": 1.8
+ },
+ "step3": {
+  "duration": 30.568,
+  "segments": [
+   {
+    "file": "step3_0.mp3",
+    "start": 0.0,
+    "duration": 3.346,
+    "spoken": "Schritt drei: den Jason-Schlüssel herunterladen."
+   },
+   {
+    "file": "step3_1.mp3",
+    "start": 5.046,
+    "duration": 3.111,
+    "spoken": "Klicken Sie in der Liste auf den neuen Service Account."
+   },
+   {
+    "file": "step3_2.mp3",
+    "start": 9.858,
+    "duration": 2.537,
+    "spoken": "Wechseln Sie oben auf den Tab Keys."
+   },
+   {
+    "file": "step3_3.mp3",
+    "start": 14.094,
+    "duration": 2.2,
+    "spoken": "Klicken Sie auf Add key"
+   },
+   {
+    "file": "step3_4.mp3",
+    "start": 17.494,
+    "duration": 2.537,
+    "spoken": "und dann auf Create new key."
+   },
+   {
+    "file": "step3_5.mp3",
+    "start": 21.731,
+    "duration": 1.439,
+    "spoken": "Wählen Sie Jason"
+   },
+   {
+    "file": "step3_6.mp3",
+    "start": 24.37,
+    "duration": 2.2,
+    "spoken": "und klicken Sie auf Create."
+   },
+   {
+    "file": "step3_7.mp3",
+    "start": 27.77,
+    "duration": 2.798,
+    "spoken": "Die Schlüsseldatei wird jetzt heruntergeladen."
+   }
+  ],
+  "cues": {
+   "row": 6.646,
+   "keys": 11.618,
+   "add": 15.134,
+   "new": 18.534,
+   "json": 22.291,
+   "create": 25.57,
+   "dl": 27.77
+  },
+  "captions": [
+   {
+    "start": 0.0,
+    "end": 3.346,
+    "words": [
+     {
+      "text": "Schritt",
+      "t": 0.0
+     },
+     {
+      "text": "drei:",
+      "t": 0.4
+     },
+     {
+      "text": "den",
+      "t": 1.28
+     },
+     {
+      "text": "JSON-Schlüssel",
+      "t": 1.52
+     },
+     {
+      "text": "herunterladen.",
+      "t": 2.32
+     }
+    ]
+   },
+   {
+    "start": 5.046,
+    "end": 6.246,
+    "words": [
+     {
+      "text": "Klicken",
+      "t": 5.046
+     },
+     {
+      "text": "Sie",
+      "t": 5.446
+     },
+     {
+      "text": "in",
+      "t": 5.566
+     },
+     {
+      "text": "der",
+      "t": 5.686
+     },
+     {
+      "text": "Liste",
+      "t": 5.886
+     }
+    ]
+   },
+   {
+    "start": 6.246,
+    "end": 8.158,
+    "words": [
+     {
+      "text": "auf",
+      "t": 6.246
+     },
+     {
+      "text": "den",
+      "t": 6.486
+     },
+     {
+      "text": "neuen",
+      "t": 6.646
+     },
+     {
+      "text": "Service",
+      "t": 6.966
+     },
+     {
+      "text": "Account.",
+      "t": 7.366
+     }
+    ]
+   },
+   {
+    "start": 9.858,
+    "end": 12.394,
+    "words": [
+     {
+      "text": "Wechseln",
+      "t": 9.858
+     },
+     {
+      "text": "Sie",
+      "t": 10.378
+     },
+     {
+      "text": "oben",
+      "t": 10.578
+     },
+     {
+      "text": "auf",
+      "t": 10.898
+     },
+     {
+      "text": "den",
+      "t": 11.058
+     },
+     {
+      "text": "Tab",
+      "t": 11.298
+     },
+     {
+      "text": "Keys.",
+      "t": 11.618
+     }
+    ]
+   },
+   {
+    "start": 14.094,
+    "end": 16.294,
+    "words": [
+     {
+      "text": "Klicken",
+      "t": 14.094
+     },
+     {
+      "text": "Sie",
+      "t": 14.494
+     },
+     {
+      "text": "auf",
+      "t": 14.654
+     },
+     {
+      "text": "Add",
+      "t": 15.134
+     },
+     {
+      "text": "key",
+      "t": 15.534
+     }
+    ]
+   },
+   {
+    "start": 17.494,
+    "end": 20.031,
+    "words": [
+     {
+      "text": "und",
+      "t": 17.494
+     },
+     {
+      "text": "dann",
+      "t": 17.734
+     },
+     {
+      "text": "auf",
+      "t": 18.054
+     },
+     {
+      "text": "Create",
+      "t": 18.534
+     },
+     {
+      "text": "new",
+      "t": 19.094
+     },
+     {
+      "text": "key.",
+      "t": 19.414
+     }
+    ]
+   },
+   {
+    "start": 21.731,
+    "end": 23.17,
+    "words": [
+     {
+      "text": "Wählen",
+      "t": 21.731
+     },
+     {
+      "text": "Sie",
+      "t": 22.131
+     },
+     {
+      "text": "JSON",
+      "t": 22.291
+     }
+    ]
+   },
+   {
+    "start": 24.37,
+    "end": 26.57,
+    "words": [
+     {
+      "text": "und",
+      "t": 24.37
+     },
+     {
+      "text": "klicken",
+      "t": 24.61
+     },
+     {
+      "text": "Sie",
+      "t": 24.93
+     },
+     {
+      "text": "auf",
+      "t": 25.21
+     },
+     {
+      "text": "Create.",
+      "t": 25.57
+     }
+    ]
+   },
+   {
+    "start": 27.77,
+    "end": 30.568,
+    "words": [
+     {
+      "text": "Die",
+      "t": 27.77
+     },
+     {
+      "text": "Schlüsseldatei",
+      "t": 28.01
+     },
+     {
+      "text": "wird",
+      "t": 28.81
+     },
+     {
+      "text": "jetzt",
+      "t": 29.05
+     },
+     {
+      "text": "heruntergeladen.",
+      "t": 29.41
+     }
+    ]
+   }
+  ],
+  "hash": "a024a993c2b86c9cc31fd21aecb7a8d4756908bd",
+  "lead": 0.5,
+  "tail": 1.8
+ },
+ "keyhint": {
+  "duration": 18.684,
+  "segments": [
+   {
+    "file": "keyhint_0.mp3",
+    "start": 0.0,
+    "duration": 4.234,
+    "spoken": "Ein Hinweis: Ist Create new key bei Ihnen ausgegraut?"
+   },
+   {
+    "file": "keyhint_1.mp3",
+    "start": 5.434,
+    "duration": 4.548,
+    "spoken": "Dann sperrt eine Richtlinie Ihrer Organisation das Erstellen von Schlüsseln."
+   },
+   {
+    "file": "keyhint_2.mp3",
+    "start": 11.182,
+    "duration": 2.876,
+    "spoken": "Bei neueren Organisationen ist das Standard."
+   },
+   {
+    "file": "keyhint_3.mp3",
+    "start": 15.259,
+    "duration": 3.425,
+    "spoken": "Ein Administrator muss die Schlüssel-Erstellung dann freigeben."
+   }
+  ],
+  "cues": {
+   "hint": 0.0,
+   "policy": 5.434,
+   "since": 11.182,
+   "admin": 15.259
+  },
+  "captions": [
+   {
+    "start": 0.0,
+    "end": 4.234,
+    "words": [
+     {
+      "text": "Ein",
+      "t": 0.0
+     },
+     {
+      "text": "Hinweis:",
+      "t": 0.293
+     },
+     {
+      "text": "Ist",
+      "t": 1.28
+     },
+     {
+      "text": "Create",
+      "t": 1.68
+     },
+     {
+      "text": "new",
+      "t": 2.16
+     },
+     {
+      "text": "key",
+      "t": 2.4
+     },
+     {
+      "text": "bei",
+      "t": 2.8
+     },
+     {
+      "text": "Ihnen",
+      "t": 2.92
+     },
+     {
+      "text": "ausgegraut?",
+      "t": 3.32
+     }
+    ]
+   },
+   {
+    "start": 5.434,
+    "end": 7.274,
+    "words": [
+     {
+      "text": "Dann",
+      "t": 5.434
+     },
+     {
+      "text": "sperrt",
+      "t": 5.755
+     },
+     {
+      "text": "eine",
+      "t": 6.114
+     },
+     {
+      "text": "Richtlinie",
+      "t": 6.354
+     },
+     {
+      "text": "Ihrer",
+      "t": 7.034
+     }
+    ]
+   },
+   {
+    "start": 7.274,
+    "end": 9.982,
+    "words": [
+     {
+      "text": "Organisation",
+      "t": 7.274
+     },
+     {
+      "text": "das",
+      "t": 8.235
+     },
+     {
+      "text": "Erstellen",
+      "t": 8.395
+     },
+     {
+      "text": "von",
+      "t": 8.954
+     },
+     {
+      "text": "Schlüsseln.",
+      "t": 9.114
+     }
+    ]
+   },
+   {
+    "start": 11.182,
+    "end": 14.059,
+    "words": [
+     {
+      "text": "Bei",
+      "t": 11.182
+     },
+     {
+      "text": "neueren",
+      "t": 11.422
+     },
+     {
+      "text": "Organisationen",
+      "t": 11.902
+     },
+     {
+      "text": "ist",
+      "t": 12.942
+     },
+     {
+      "text": "das",
+      "t": 13.102
+     },
+     {
+      "text": "Standard.",
+      "t": 13.462
+     }
+    ]
+   },
+   {
+    "start": 15.259,
+    "end": 18.683,
+    "words": [
+     {
+      "text": "Ein",
+      "t": 15.259
+     },
+     {
+      "text": "Administrator",
+      "t": 15.859
+     },
+     {
+      "text": "muss",
+      "t": 16.339
+     },
+     {
+      "text": "die",
+      "t": 16.579
+     },
+     {
+      "text": "Schlüssel-Erstellung",
+      "t": 16.699
+     },
+     {
+      "text": "dann",
+      "t": 17.579
+     },
+     {
+      "text": "freigeben.",
+      "t": 17.819
+     }
+    ]
+   }
+  ],
+  "hash": "a9d633851ec42791c3d572d7ec3a192de586b30f",
+  "lead": 0.4,
+  "tail": 1.0
+ },
+ "security": {
+  "duration": 16.546,
+  "segments": [
+   {
+    "file": "security_0.mp3",
+    "start": 0.0,
+    "duration": 3.503,
+    "spoken": "Wichtig: Diese Datei ist ein Zugangsschlüssel."
+   },
+   {
+    "file": "security_1.mp3",
+    "start": 4.703,
+    "duration": 2.28,
+    "spoken": "Verschicken Sie sie nicht per E-Mail,"
+   },
+   {
+    "file": "security_2.mp3",
+    "start": 8.183,
+    "duration": 3.503,
+    "spoken": "und legen Sie sie nicht in Git oder öffentlichen Ordnern ab."
+   },
+   {
+    "file": "security_3.mp3",
+    "start": 12.886,
+    "duration": 3.66,
+    "spoken": "Schlüssel, die Sie nicht mehr brauchen, löschen Sie in der Cloud Console."
+   }
+  ],
+  "cues": {
+   "warn": 0.0,
+   "mail": 4.703,
+   "git": 8.183,
+   "del": 12.886
+  },
+  "captions": [
+   {
+    "start": 0.0,
+    "end": 3.503,
+    "words": [
+     {
+      "text": "Wichtig:",
+      "t": 0.0
+     },
+     {
+      "text": "Diese",
+      "t": 1.12
+     },
+     {
+      "text": "Datei",
+      "t": 1.44
+     },
+     {
+      "text": "ist",
+      "t": 1.92
+     },
+     {
+      "text": "ein",
+      "t": 2.16
+     },
+     {
+      "text": "Zugangsschlüssel.",
+      "t": 2.32
+     }
+    ]
+   },
+   {
+    "start": 4.703,
+    "end": 6.983,
+    "words": [
+     {
+      "text": "Verschicken",
+      "t": 4.703
+     },
+     {
+      "text": "Sie",
+      "t": 5.183
+     },
+     {
+      "text": "sie",
+      "t": 5.343
+     },
+     {
+      "text": "nicht",
+      "t": 5.583
+     },
+     {
+      "text": "per",
+      "t": 5.903
+     },
+     {
+      "text": "E-Mail,",
+      "t": 6.143
+     }
+    ]
+   },
+   {
+    "start": 8.183,
+    "end": 9.543,
+    "words": [
+     {
+      "text": "und",
+      "t": 8.183
+     },
+     {
+      "text": "legen",
+      "t": 8.463
+     },
+     {
+      "text": "Sie",
+      "t": 8.663
+     },
+     {
+      "text": "sie",
+      "t": 8.823
+     },
+     {
+      "text": "nicht",
+      "t": 9.023
+     },
+     {
+      "text": "in",
+      "t": 9.383
+     }
+    ]
+   },
+   {
+    "start": 9.543,
+    "end": 11.686,
+    "words": [
+     {
+      "text": "Git",
+      "t": 9.543
+     },
+     {
+      "text": "oder",
+      "t": 9.943
+     },
+     {
+      "text": "öffentlichen",
+      "t": 10.263
+     },
+     {
+      "text": "Ordnern",
+      "t": 10.823
+     },
+     {
+      "text": "ab.",
+      "t": 11.343
+     }
+    ]
+   },
+   {
+    "start": 12.886,
+    "end": 14.806,
+    "words": [
+     {
+      "text": "Schlüssel,",
+      "t": 12.886
+     },
+     {
+      "text": "die",
+      "t": 13.406
+     },
+     {
+      "text": "Sie",
+      "t": 13.526
+     },
+     {
+      "text": "nicht",
+      "t": 13.646
+     },
+     {
+      "text": "mehr",
+      "t": 13.873
+     },
+     {
+      "text": "brauchen,",
+      "t": 14.006
+     }
+    ]
+   },
+   {
+    "start": 14.806,
+    "end": 16.546,
+    "words": [
+     {
+      "text": "löschen",
+      "t": 14.806
+     },
+     {
+      "text": "Sie",
+      "t": 15.126
+     },
+     {
+      "text": "in",
+      "t": 15.286
+     },
+     {
+      "text": "der",
+      "t": 15.406
+     },
+     {
+      "text": "Cloud",
+      "t": 15.526
+     },
+     {
+      "text": "Console.",
+      "t": 15.846
+     }
+    ]
+   }
+  ],
+  "hash": "fc2e2a0c68acab0dda3b682c8c026c69524621f9",
+  "lead": 0.4,
+  "tail": 1.0
+ },
+ "step4": {
+  "duration": 46.899,
+  "segments": [
+   {
+    "file": "step4_0.mp3",
+    "start": 0.0,
+    "duration": 4.234,
+    "spoken": "Schritt vier: den Service Account in Google Analytics freigeben."
+   },
+   {
+    "file": "step4_1.mp3",
+    "start": 5.934,
+    "duration": 3.817,
+    "spoken": "Kopieren Sie zuerst die E-Mail-Adresse des Service Accounts."
+   },
+   {
+    "file": "step4_2.mp3",
+    "start": 11.451,
+    "duration": 2.38,
+    "spoken": "Öffnen Sie dann Google Analytics"
+   },
+   {
+    "file": "step4_3.mp3",
+    "start": 15.031,
+    "duration": 2.615,
+    "spoken": "und klicken Sie unten links auf Admin."
+   },
+   {
+    "file": "step4_4.mp3",
+    "start": 19.346,
+    "duration": 3.817,
+    "spoken": "Prüfen Sie oben, ob die richtige Property ausgewählt ist."
+   },
+   {
+    "file": "step4_5.mp3",
+    "start": 24.862,
+    "duration": 4.783,
+    "spoken": "Öffnen Sie unter Property settings den Punkt Property access management."
+   },
+   {
+    "file": "step4_6.mp3",
+    "start": 31.345,
+    "duration": 1.831,
+    "spoken": "Klicken Sie auf das Plus"
+   },
+   {
+    "file": "step4_7.mp3",
+    "start": 34.377,
+    "duration": 2.145,
+    "spoken": "und auf Add users."
+   },
+   {
+    "file": "step4_8.mp3",
+    "start": 38.221,
+    "duration": 2.145,
+    "spoken": "Fügen Sie die E-Mail-Adresse ein."
+   },
+   {
+    "file": "step4_9.mp3",
+    "start": 41.566,
+    "duration": 2.145,
+    "spoken": "Wählen Sie die Rolle Viewer"
+   },
+   {
+    "file": "step4_10.mp3",
+    "start": 44.911,
+    "duration": 1.988,
+    "spoken": "und klicken Sie auf Add."
+   }
+  ],
+  "cues": {
+   "copy": 7.495,
+   "ga": 11.451,
+   "admin": 16.871,
+   "prop": 19.346,
+   "aam": 27.582,
+   "plus": 32.305,
+   "addusers": 35.257,
+   "paste": 38.221,
+   "viewer": 42.766,
+   "add": 46.031
+  },
+  "captions": [
+   {
+    "start": 0.0,
+    "end": 4.234,
+    "words": [
+     {
+      "text": "Schritt",
+      "t": 0.0
+     },
+     {
+      "text": "vier:",
+      "t": 0.4
+     },
+     {
+      "text": "den",
+      "t": 1.28
+     },
+     {
+      "text": "Service",
+      "t": 1.44
+     },
+     {
+      "text": "Account",
+      "t": 1.84
+     },
+     {
+      "text": "in",
+      "t": 2.32
+     },
+     {
+      "text": "Google",
+      "t": 2.48
+     },
+     {
+      "text": "Analytics",
+      "t": 3.0
+     },
+     {
+      "text": "freigeben.",
+      "t": 3.36
+     }
+    ]
+   },
+   {
+    "start": 5.934,
+    "end": 9.751,
+    "words": [
+     {
+      "text": "Kopieren",
+      "t": 5.934
+     },
+     {
+      "text": "Sie",
+      "t": 6.495
+     },
+     {
+      "text": "zuerst",
+      "t": 6.614
+     },
+     {
+      "text": "die",
+      "t": 7.295
+     },
+     {
+      "text": "E-Mail-Adresse",
+      "t": 7.495
+     },
+     {
+      "text": "des",
+      "t": 8.255
+     },
+     {
+      "text": "Service",
+      "t": 8.415
+     },
+     {
+      "text": "Accounts.",
+      "t": 8.814
+     }
+    ]
+   },
+   {
+    "start": 11.451,
+    "end": 13.831,
+    "words": [
+     {
+      "text": "Öffnen",
+      "t": 11.451
+     },
+     {
+      "text": "Sie",
+      "t": 11.851
+     },
+     {
+      "text": "dann",
+      "t": 11.971
+     },
+     {
+      "text": "Google",
+      "t": 12.331
+     },
+     {
+      "text": "Analytics",
+      "t": 12.651
+     }
+    ]
+   },
+   {
+    "start": 15.031,
+    "end": 17.646,
+    "words": [
+     {
+      "text": "und",
+      "t": 15.031
+     },
+     {
+      "text": "klicken",
+      "t": 15.271
+     },
+     {
+      "text": "Sie",
+      "t": 15.591
+     },
+     {
+      "text": "unten",
+      "t": 15.751
+     },
+     {
+      "text": "links",
+      "t": 16.071
+     },
+     {
+      "text": "auf",
+      "t": 16.471
+     },
+     {
+      "text": "Admin.",
+      "t": 16.871
+     }
+    ]
+   },
+   {
+    "start": 19.346,
+    "end": 23.162,
+    "words": [
+     {
+      "text": "Prüfen",
+      "t": 19.346
+     },
+     {
+      "text": "Sie",
+      "t": 19.866
+     },
+     {
+      "text": "oben,",
+      "t": 20.106
+     },
+     {
+      "text": "ob",
+      "t": 20.546
+     },
+     {
+      "text": "die",
+      "t": 20.786
+     },
+     {
+      "text": "richtige",
+      "t": 20.946
+     },
+     {
+      "text": "Property",
+      "t": 21.346
+     },
+     {
+      "text": "ausgewählt",
+      "t": 21.906
+     },
+     {
+      "text": "ist.",
+      "t": 22.466
+     }
+    ]
+   },
+   {
+    "start": 24.862,
+    "end": 26.862,
+    "words": [
+     {
+      "text": "Öffnen",
+      "t": 24.862
+     },
+     {
+      "text": "Sie",
+      "t": 25.262
+     },
+     {
+      "text": "unter",
+      "t": 25.422
+     },
+     {
+      "text": "Property",
+      "t": 25.742
+     },
+     {
+      "text": "settings",
+      "t": 26.302
+     }
+    ]
+   },
+   {
+    "start": 26.862,
+    "end": 29.645,
+    "words": [
+     {
+      "text": "den",
+      "t": 26.862
+     },
+     {
+      "text": "Punkt",
+      "t": 27.102
+     },
+     {
+      "text": "Property",
+      "t": 27.582
+     },
+     {
+      "text": "access",
+      "t": 28.142
+     },
+     {
+      "text": "management.",
+      "t": 28.622
+     }
+    ]
+   },
+   {
+    "start": 31.345,
+    "end": 33.177,
+    "words": [
+     {
+      "text": "Klicken",
+      "t": 31.345
+     },
+     {
+      "text": "Sie",
+      "t": 31.745
+     },
+     {
+      "text": "auf",
+      "t": 31.905
+     },
+     {
+      "text": "das",
+      "t": 32.065
+     },
+     {
+      "text": "Plus",
+      "t": 32.305
+     }
+    ]
+   },
+   {
+    "start": 34.377,
+    "end": 36.521,
+    "words": [
+     {
+      "text": "und",
+      "t": 34.377
+     },
+     {
+      "text": "auf",
+      "t": 34.857
+     },
+     {
+      "text": "Add",
+      "t": 35.257
+     },
+     {
+      "text": "users.",
+      "t": 35.657
+     }
+    ]
+   },
+   {
+    "start": 38.221,
+    "end": 40.366,
+    "words": [
+     {
+      "text": "Fügen",
+      "t": 38.221
+     },
+     {
+      "text": "Sie",
+      "t": 38.541
+     },
+     {
+      "text": "die",
+      "t": 38.741
+     },
+     {
+      "text": "E-Mail-Adresse",
+      "t": 38.941
+     },
+     {
+      "text": "ein.",
+      "t": 39.661
+     }
+    ]
+   },
+   {
+    "start": 41.566,
+    "end": 43.711,
+    "words": [
+     {
+      "text": "Wählen",
+      "t": 41.566
+     },
+     {
+      "text": "Sie",
+      "t": 41.966
+     },
+     {
+      "text": "die",
+      "t": 42.126
+     },
+     {
+      "text": "Rolle",
+      "t": 42.286
+     },
+     {
+      "text": "Viewer",
+      "t": 42.766
+     }
+    ]
+   },
+   {
+    "start": 44.911,
+    "end": 46.899,
+    "words": [
+     {
+      "text": "und",
+      "t": 44.911
+     },
+     {
+      "text": "klicken",
+      "t": 45.151
+     },
+     {
+      "text": "Sie",
+      "t": 45.471
+     },
+     {
+      "text": "auf",
+      "t": 45.751
+     },
+     {
+      "text": "Add.",
+      "t": 46.031
+     }
+    ]
+   }
+  ],
+  "hash": "af01c413a23962cd5e81d6a252c0b4423dedccee",
+  "lead": 0.5,
+  "tail": 1.8
+ },
+ "step5": {
+  "duration": 21.031,
+  "segments": [
+   {
+    "file": "step5_0.mp3",
+    "start": 0.0,
+    "duration": 3.346,
+    "spoken": "Schritt fünf: die Property-ID notieren."
+   },
+   {
+    "file": "step5_1.mp3",
+    "start": 5.046,
+    "duration": 3.033,
+    "spoken": "Öffnen Sie in Google Analytics wieder Admin."
+   },
+   {
+    "file": "step5_2.mp3",
+    "start": 9.779,
+    "duration": 3.999,
+    "spoken": "Klicken Sie unter Property settings auf Property details."
+   },
+   {
+    "file": "step5_3.mp3",
+    "start": 15.479,
+    "duration": 3.033,
+    "spoken": "Oben rechts steht die Property ID."
+   },
+   {
+    "file": "step5_4.mp3",
+    "start": 19.711,
+    "duration": 1.32,
+    "spoken": "Kopieren Sie sie."
+   }
+  ],
+  "cues": {
+   "admin": 7.126,
+   "ps": 12.259,
+   "pid": 15.479,
+   "copy": 19.711
+  },
+  "captions": [
+   {
+    "start": 0.0,
+    "end": 3.346,
+    "words": [
+     {
+      "text": "Schritt",
+      "t": 0.0
+     },
+     {
+      "text": "fünf:",
+      "t": 0.4
+     },
+     {
+      "text": "die",
+      "t": 1.28
+     },
+     {
+      "text": "Property-ID",
+      "t": 1.44
+     },
+     {
+      "text": "notieren.",
+      "t": 2.6
+     }
+    ]
+   },
+   {
+    "start": 5.046,
+    "end": 8.079,
+    "words": [
+     {
+      "text": "Öffnen",
+      "t": 5.046
+     },
+     {
+      "text": "Sie",
+      "t": 5.446
+     },
+     {
+      "text": "in",
+      "t": 5.606
+     },
+     {
+      "text": "Google",
+      "t": 5.766
+     },
+     {
+      "text": "Analytics",
+      "t": 6.086
+     },
+     {
+      "text": "wieder",
+      "t": 6.806
+     },
+     {
+      "text": "Admin.",
+      "t": 7.126
+     }
+    ]
+   },
+   {
+    "start": 9.779,
+    "end": 13.779,
+    "words": [
+     {
+      "text": "Klicken",
+      "t": 9.779
+     },
+     {
+      "text": "Sie",
+      "t": 10.179
+     },
+     {
+      "text": "unter",
+      "t": 10.419
+     },
+     {
+      "text": "Property",
+      "t": 10.659
+     },
+     {
+      "text": "settings",
+      "t": 11.219
+     },
+     {
+      "text": "auf",
+      "t": 11.859
+     },
+     {
+      "text": "Property",
+      "t": 12.259
+     },
+     {
+      "text": "details.",
+      "t": 12.819
+     }
+    ]
+   },
+   {
+    "start": 15.479,
+    "end": 18.511,
+    "words": [
+     {
+      "text": "Oben",
+      "t": 15.479
+     },
+     {
+      "text": "rechts",
+      "t": 15.799
+     },
+     {
+      "text": "steht",
+      "t": 16.279
+     },
+     {
+      "text": "die",
+      "t": 16.559
+     },
+     {
+      "text": "Property",
+      "t": 16.759
+     },
+     {
+      "text": "ID.",
+      "t": 17.479
+     }
+    ]
+   },
+   {
+    "start": 19.711,
+    "end": 21.031,
+    "words": [
+     {
+      "text": "Kopieren",
+      "t": 19.711
+     },
+     {
+      "text": "Sie",
+      "t": 20.271
+     },
+     {
+      "text": "sie.",
+      "t": 20.431
+     }
+    ]
+   }
+  ],
+  "hash": "1784134b8fdaf97b01020616f5209ce8dd03c86f",
+  "lead": 0.5,
+  "tail": 1.8
+ },
+ "outro": {
+  "duration": 13.153,
+  "segments": [
+   {
+    "file": "outro_0.mp3",
+    "start": 0.0,
+    "duration": 1.24,
+    "spoken": "Geschafft."
+   },
+   {
+    "file": "outro_1.mp3",
+    "start": 2.44,
+    "duration": 6.559,
+    "spoken": "Sie haben jetzt die Jason-Schlüsseldatei und die Property-ID – alles, was Sie für den API-Zugang brauchen."
+   },
+   {
+    "file": "outro_2.mp3",
+    "start": 10.199,
+    "duration": 2.954,
+    "spoken": "Alle Schritte finden Sie auch kompakt im Merkblatt."
+   }
+  ],
+  "cues": {
+   "check1": 0.0,
+   "check2": 4.6,
+   "end": 6.707
+  },
+  "captions": [
+   {
+    "start": 0.0,
+    "end": 1.24,
+    "words": [
+     {
+      "text": "Geschafft.",
+      "t": 0.0
+     }
+    ]
+   },
+   {
+    "start": 2.44,
+    "end": 6.707,
+    "words": [
+     {
+      "text": "Sie",
+      "t": 2.44
+     },
+     {
+      "text": "haben",
+      "t": 2.68
+     },
+     {
+      "text": "jetzt",
+      "t": 2.92
+     },
+     {
+      "text": "die",
+      "t": 3.16
+     },
+     {
+      "text": "JSON-Schlüsseldatei",
+      "t": 3.32
+     },
+     {
+      "text": "und",
+      "t": 4.6
+     },
+     {
+      "text": "die",
+      "t": 4.84
+     },
+     {
+      "text": "Property-ID",
+      "t": 5.0
+     },
+     {
+      "text": "–",
+      "t": 6.44
+     }
+    ]
+   },
+   {
+    "start": 6.707,
+    "end": 8.999,
+    "words": [
+     {
+      "text": "alles,",
+      "t": 6.707
+     },
+     {
+      "text": "was",
+      "t": 6.92
+     },
+     {
+      "text": "Sie",
+      "t": 7.08
+     },
+     {
+      "text": "für",
+      "t": 7.2
+     },
+     {
+      "text": "den",
+      "t": 7.32
+     },
+     {
+      "text": "API-Zugang",
+      "t": 7.48
+     },
+     {
+      "text": "brauchen.",
+      "t": 8.36
+     }
+    ]
+   },
+   {
+    "start": 10.199,
+    "end": 13.154,
+    "words": [
+     {
+      "text": "Alle",
+      "t": 10.199
+     },
+     {
+      "text": "Schritte",
+      "t": 10.519
+     },
+     {
+      "text": "finden",
+      "t": 10.919
+     },
+     {
+      "text": "Sie",
+      "t": 11.239
+     },
+     {
+      "text": "auch",
+      "t": 11.452
+     },
+     {
+      "text": "kompakt",
+      "t": 11.599
+     },
+     {
+      "text": "im",
+      "t": 12.119
+     },
+     {
+      "text": "Merkblatt.",
+      "t": 12.279
+     }
+    ]
+   }
+  ],
+  "hash": "ead044543881d6fb64859add297037d0cc1cac22",
+  "lead": 0.5,
+  "tail": 3.5
+ }
+}

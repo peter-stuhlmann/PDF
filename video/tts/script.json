@@ -1,0 +1,68 @@
+{
+  "provider": "elevenlabs",
+  "elevenlabs": {
+    "model": "eleven_v4",
+    "voice_id": "j6tJ8jbxXyUvoq0QGMNY"
+  },
+  "pronounce": {
+    "JSON": "Jason",
+    "GA4": "G A 4",
+    "ga4-reporting-bot": "G A 4 Reporting Bot",
+    "APIs": "A-P-Is"
+  },
+  "voice": "de-DE-TanjaNeural",
+  "rate": "-6%",
+  "pause": 1.2,
+  "pauseLong": 1.7,
+  "scenes": [
+    {
+      "id": "intro",
+      "lead": 1.0,
+      "text": "Google Analytics 4 per API anbinden – Schritt für Schritt. / [[two]]Am Ende haben Sie zwei Dinge: [[json]]eine JSON-Schlüsseldatei [[pid]]und die Property-ID Ihrer GA4-Property."
+    },
+    {
+      "id": "overview",
+      "text": "Das Ganze dauert nur wenige Minuten. / [[cloud]]Die ersten drei Schritte erledigen Sie in der Google Cloud Console, [[ga]]die letzten zwei in Google Analytics."
+    },
+    {
+      "id": "step1",
+      "tail": 1.8,
+      "text": "Schritt eins: die Google Analytics Data API aktivieren. // [[url]]Öffnen Sie die Google Cloud Console und melden Sie sich an. / Wählen Sie oben ein [[picker]]Projekt aus – / oder legen Sie mit [[newproj]]New Project ein neues an. // Öffnen Sie dann links das [[menu]]Menü / und gehen Sie auf [[apis]]APIs and Services, / dort auf [[library]]Library. // [[search]]Suchen Sie nach Google Analytics Data API / und klicken Sie auf das [[result]]Ergebnis. // Jetzt nur noch auf [[enable]]Enable klicken. / [[done]]Fertig – die API ist aktiv."
+    },
+    {
+      "id": "step2",
+      "tail": 1.8,
+      "text": "Schritt zwei: einen Service Account erstellen. // Öffnen Sie unter APIs and Services den Bereich [[creds]]Credentials. // Klicken Sie oben auf [[create]]Create credentials / und wählen Sie [[sa]]Service account. // [[name]]Geben Sie einen aussagekräftigen Namen ein, zum Beispiel ga4-reporting-bot. / [[id]]Die Service-Account-ID füllt sich automatisch. // Klicken Sie auf [[cac]]Create and continue. // Die optionalen Berechtigungen überspringen Sie mit [[skip]]Continue / und [[done]]Done."
+    },
+    {
+      "id": "step3",
+      "tail": 1.8,
+      "text": "Schritt drei: den JSON-Schlüssel herunterladen. // Klicken Sie in der Liste auf den [[row]]neuen Service Account. // Wechseln Sie oben auf den Tab [[keys]]Keys. // Klicken Sie auf [[add]]Add key / und dann auf [[new]]Create new key. // Wählen Sie [[json]]JSON / und klicken Sie auf [[create]]Create. / [[dl]]Die Schlüsseldatei wird jetzt heruntergeladen."
+    },
+    {
+      "id": "keyhint",
+      "lead": 0.4,
+      "text": "[[hint]]Ein Hinweis: Ist Create new key bei Ihnen ausgegraut? / [[policy]]Dann sperrt eine Richtlinie Ihrer Organisation das Erstellen von Schlüsseln. / [[since]]Bei neueren Organisationen ist das Standard. / [[admin]]Ein Administrator muss die Schlüssel-Erstellung dann freigeben."
+    },
+    {
+      "id": "security",
+      "lead": 0.4,
+      "text": "[[warn]]Wichtig: Diese Datei ist ein Zugangsschlüssel. / [[mail]]Verschicken Sie sie nicht per E-Mail, / [[git]]und legen Sie sie nicht in Git oder öffentlichen Ordnern ab. / [[del]]Schlüssel, die Sie nicht mehr brauchen, löschen Sie in der Cloud Console."
+    },
+    {
+      "id": "step4",
+      "tail": 1.8,
+      "text": "Schritt vier: den Service Account in Google Analytics freigeben. // Kopieren Sie zuerst die [[copy]]E-Mail-Adresse des Service Accounts. // [[ga]]Öffnen Sie dann Google Analytics / und klicken Sie unten links auf [[admin]]Admin. // [[prop]]Prüfen Sie oben, ob die richtige Property ausgewählt ist. // Öffnen Sie unter Property settings den Punkt [[aam]]Property access management. // Klicken Sie auf das [[plus]]Plus / und auf [[addusers]]Add users. // [[paste]]Fügen Sie die E-Mail-Adresse ein. / Wählen Sie die Rolle [[viewer]]Viewer / und klicken Sie auf [[add]]Add."
+    },
+    {
+      "id": "step5",
+      "tail": 1.8,
+      "text": "Schritt fünf: die Property-ID notieren. // Öffnen Sie in Google Analytics wieder [[admin]]Admin. // Klicken Sie unter Property settings auf [[ps]]Property details. // [[pid]]Oben rechts steht die Property ID. / [[copy]]Kopieren Sie sie."
+    },
+    {
+      "id": "outro",
+      "tail": 3.5,
+      "text": "[[check1]]Geschafft. / Sie haben jetzt die JSON-Schlüsseldatei [[check2]]und die Property-ID – [[end]]alles, was Sie für den API-Zugang brauchen. / Alle Schritte finden Sie auch kompakt im Merkblatt."
+    }
+  ]
+}

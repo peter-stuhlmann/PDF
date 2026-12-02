@@ -1,0 +1,23 @@
+{
+  "name": "ga4-setup-video",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "voice": "python tts/generate.py",
+    "studio": "remotion studio",
+    "render": "remotion render GA4Setup out/ga4-setup.mp4",
+    "still": "remotion still GA4Setup out/still.png"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.548",
+    "@remotion/google-fonts": "4.0.548",
+    "@remotion/layout-utils": "4.0.548",
+    "react": "19.2.0",
+    "react-dom": "19.2.0",
+    "remotion": "4.0.548"
+  },
+  "devDependencies": {
+    "@types/react": "19.2.2",
+    "typescript": "5.9.3"
+  }
+}
